@@ -27,7 +27,6 @@ namespace Laba_3_OOP
 
         private Button buttonStart;
         private Button buttonCancel;
-        private Button buttonGenerate;
 
         private ProgressBar progressBar;
         private Label labelStatus;
@@ -44,7 +43,6 @@ namespace Laba_3_OOP
             this.checkBoxInPlace = new CheckBox();
             this.buttonStart = new Button();
             this.buttonCancel = new Button();
-            this.buttonGenerate = new Button();
             this.progressBar = new ProgressBar();
             this.labelStatus = new Label();
             this.textBoxLog = new TextBox();
@@ -100,12 +98,6 @@ namespace Laba_3_OOP
             this.buttonCancel.Enabled = false;
             this.buttonCancel.Click += new EventHandler(this.buttonCancel_Click);
 
-            // buttonGenerate — открыть форму генерации тестовых файлов
-            this.buttonGenerate.Location = new System.Drawing.Point(598, 155);
-            this.buttonGenerate.Size = new System.Drawing.Size(180, 35);
-            this.buttonGenerate.Text = "Сгенерировать тестовые файлы";
-            this.buttonGenerate.Click += new EventHandler(this.buttonGenerate_Click);
-
             // progressBar — полоса прогресса
             this.progressBar.Location = new System.Drawing.Point(12, 205);
             this.progressBar.Size = new System.Drawing.Size(766, 25);
@@ -140,7 +132,6 @@ namespace Laba_3_OOP
             this.Controls.Add(this.buttonBrowseTarget);
             this.Controls.Add(this.buttonStart);
             this.Controls.Add(this.buttonCancel);
-            this.Controls.Add(this.buttonGenerate);
             this.Controls.Add(this.progressBar);
             this.Controls.Add(this.labelStatus);
             this.Controls.Add(this.textBoxLog);

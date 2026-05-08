@@ -140,13 +140,6 @@ namespace Laba_3_OOP
             labelStatus.Text = "Отменяю...";
         }
 
-        // Открывает форму генерации тестовых файлов.
-        private void buttonGenerate_Click(object? sender, EventArgs e)
-        {
-            using var form = new GenerateForm();
-            form.ShowDialog(this);
-        }
-
         // Метод-приёмник прогресса — обновляет прогрессбар, статус и лог.
         // Вызывается уже в UI-потоке благодаря Progress<T>.
         private void OnProgress(ProgressInfo info)
@@ -177,7 +170,6 @@ namespace Laba_3_OOP
             buttonBrowseSource.Enabled = !busy;
             buttonBrowseTarget.Enabled = !busy && !checkBoxInPlace.Checked;
             checkBoxInPlace.Enabled = !busy;
-            buttonGenerate.Enabled = !busy;
             buttonCancel.Enabled = busy;
         }
     }
